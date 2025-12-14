@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-12-11T09:50:56.610811",
+  "environments": {
+    "liboqs": true,
+    "openssl": true,
+    "pqmagic": true
+  },
+  "results": [
+    {
+      "type": "Signature",
+      "algorithm": "ML-DSA-44",
+      "signer": "liboqs",
+      "verifier": "openssl",
+      "success": true
+    },
+    {
+      "type": "Signature",
+      "algorithm": "ML-DSA-44",
+      "signer": "openssl",
+      "verifier": "liboqs",
+      "success": true
+    },
+    {
+      "type": "Signature",
+      "algorithm": "ML-DSA-44",
+      "signer": "liboqs",
+      "verifier": "pqmagic",
+      "success": true
+    },
+    {
+      "type": "Signature",
+      "algorithm": "ML-DSA-44",
+      "signer": "pqmagic",
+      "verifier": "liboqs",
+      "success": true
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "total": 4
+  }
+}

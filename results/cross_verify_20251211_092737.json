@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-12-11T09:27:37.904247",
+  "environments": {
+    "liboqs": true,
+    "openssl": true,
+    "pqmagic": true
+  },
+  "results": [
+    {
+      "type": "KEM",
+      "algorithm": "ML-KEM-1024",
+      "keygen": "liboqs",
+      "encap": "pqmagic",
+      "success": true
+    },
+    {
+      "type": "KEM",
+      "algorithm": "ML-KEM-1024",
+      "keygen": "pqmagic",
+      "encap": "liboqs",
+      "success": true
+    },
+    {
+      "type": "KEM",
+      "algorithm": "ML-KEM-1024",
+      "keygen": "liboqs",
+      "encap": "openssl",
+      "success": true
+    },
+    {
+      "type": "KEM",
+      "algorithm": "ML-KEM-1024",
+      "keygen": "openssl",
+      "encap": "liboqs",
+      "success": true
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "total": 4
+  }
+}

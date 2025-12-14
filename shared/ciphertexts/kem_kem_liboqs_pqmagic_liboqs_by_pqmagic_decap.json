@@ -1,0 +1,6 @@
+{
+  "algorithm": "ML-KEM-1024",
+  "decapsulator": "liboqs",
+  "encapsulator": "pqmagic",
+  "shared_secret": "NDIk+IxQ5Hn1bLdkvHiFuY5ThOYhYLqcgFu9D5D1sY8="
+}
