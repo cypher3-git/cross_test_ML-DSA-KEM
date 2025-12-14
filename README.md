@@ -32,6 +32,7 @@
 cross_test/
 ├── cross_verify.py        # 主交叉验证脚本
 ├── key_converter.py       # 密钥格式转换工具
+├── clean.sh               # 清理测试生成的中间文件
 ├── liboqs_test/           # liboqs 操作脚本
 │   └── pqc_ops.py
 ├── openssl_test/          # OpenSSL 操作脚本
